@@ -1,5 +1,9 @@
 # Changelog
 
+## v7.6.1 (2026-12-16)
+
+- Major vulnerability patching for `cryptography`, `pyopenssl`, `urllib3`, `pymongo` packages
+
 ## v7.6.0 (2026-05-08)
 
 - Major vulnerability patching for `cryptography` and `pyopenssl` packages
